@@ -1,0 +1,12 @@
+pandas==2.2.3
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+matplotlib
+seaborn
+shap
+streamlit
+joblib
+jupyter
+ucimlrepo
