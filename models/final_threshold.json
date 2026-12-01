@@ -1,0 +1,6 @@
+{
+  "model_name": "Random Forest",
+  "threshold": 0.41,
+  "oof_f2": 0.3628,
+  "selection_reason": "Highest test ROC-AUC (0.6585), highest F2 score (0.3659) at threshold 0.41, strong PR-AUC (0.1781), and 70.72% recall without requiring extreme probability thresholds."
+}

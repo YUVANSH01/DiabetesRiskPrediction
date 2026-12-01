@@ -1,0 +1,18 @@
+{
+  "Logistic Regression": {
+    "threshold": 0.43,
+    "oof_f2": 0.3608
+  },
+  "Decision Tree": {
+    "threshold": 0.15,
+    "oof_f2": 0.3369
+  },
+  "Random Forest": {
+    "threshold": 0.41,
+    "oof_f2": 0.3628
+  },
+  "XGBoost": {
+    "threshold": 0.07,
+    "oof_f2": 0.3556
+  }
+}
