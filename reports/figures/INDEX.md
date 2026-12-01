@@ -1,0 +1,26 @@
+# Figures Index
+
+- `01_target_distribution.png`: Class distribution of 30-day readmission (`target`: 0 vs. 1) after cleaning.
+- `02_numeric_distributions.png`: Histograms and density plots of numeric clinical and utilization features.
+- `03_numeric_vs_target.png`: Boxplots comparing numeric feature distributions across readmitted vs. non-readmitted patients.
+- `04_correlation_heatmap.png`: Pearson correlation matrix of numeric features and the readmission target.
+- `05_rate_by_A1Cresult.png`: 30-day readmission rate stratified by HbA1c test result (`A1Cresult`).
+- `05_rate_by_admission_source_id.png`: 30-day readmission rate by admission source ID.
+- `05_rate_by_admission_type_id.png`: 30-day readmission rate by admission type ID.
+- `05_rate_by_change.png`: 30-day readmission rate by whether diabetes medication was changed (`change`).
+- `05_rate_by_diabetesMed.png`: 30-day readmission rate by whether any diabetes medication was prescribed (`diabetesMed`).
+- `05_rate_by_diag_1.png`: 30-day readmission rate by grouped primary diagnosis category (`diag_1`).
+- `05_rate_by_discharge_disposition_id.png`: 30-day readmission rate by discharge disposition ID.
+- `05_rate_by_gender.png`: 30-day readmission rate by patient gender.
+- `05_rate_by_insulin.png`: 30-day readmission rate by insulin dosage status (`insulin`).
+- `05_rate_by_max_glu_serum.png`: 30-day readmission rate by maximum glucose serum test result (`max_glu_serum`).
+- `05_rate_by_medical_specialty.png`: 30-day readmission rate by admitting/attending medical specialty.
+- `05_rate_by_payer_code.png`: 30-day readmission rate by insurance payer code.
+- `05_rate_by_race.png`: 30-day readmission rate by patient race.
+- `06_rate_by_age_group.png`: 30-day readmission rate across 10-year age brackets.
+- `07_rate_by_prior_inpatient.png`: 30-day readmission rate by number of prior inpatient visits.
+- `20_baseline_vs_tuned.png`: 5-fold CV performance comparison between baseline and hyperparameter-tuned models.
+- `21_roc_curves.png`: Held-out test set ROC curves for all four tuned models.
+- `22_pr_curves.png`: Held-out test set Precision-Recall curves for all four tuned models.
+- `23_confusion_matrices.png`: Held-out test set confusion matrices at optimized F2 thresholds.
+- `24_feature_importance.png`: Top feature importances for the final selected Random Forest model.
