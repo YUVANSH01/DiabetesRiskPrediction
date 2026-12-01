@@ -1,0 +1,64 @@
+{
+  "Logistic Regression": {
+    "winning_strategy": "Class-Weight",
+    "best_cv_roc_auc": 0.647,
+    "train_roc_auc": 0.6593,
+    "val_roc_auc": 0.647,
+    "overfitting_gap": 0.0123,
+    "overfitting_flag": false,
+    "best_params": {
+      "C": 0.06789053271698488,
+      "penalty": "l1",
+      "solver": "liblinear"
+    },
+    "tuning_time_seconds": 684.19
+  },
+  "Decision Tree": {
+    "winning_strategy": "SMOTE",
+    "best_cv_roc_auc": 0.5946,
+    "train_roc_auc": 0.5996,
+    "val_roc_auc": 0.5946,
+    "overfitting_gap": 0.005,
+    "overfitting_flag": false,
+    "best_params": {
+      "min_samples_split": 50,
+      "min_samples_leaf": 50,
+      "max_depth": 5,
+      "criterion": "gini"
+    },
+    "tuning_time_seconds": 98.83
+  },
+  "Random Forest": {
+    "winning_strategy": "Class-Weight",
+    "best_cv_roc_auc": 0.6544,
+    "train_roc_auc": 0.8468,
+    "val_roc_auc": 0.6544,
+    "overfitting_gap": 0.1925,
+    "overfitting_flag": true,
+    "best_params": {
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 25,
+      "max_features": "sqrt",
+      "max_depth": 20
+    },
+    "tuning_time_seconds": 487.49
+  },
+  "XGBoost": {
+    "winning_strategy": "SMOTE",
+    "best_cv_roc_auc": 0.6447,
+    "train_roc_auc": 0.7468,
+    "val_roc_auc": 0.6447,
+    "overfitting_gap": 0.1022,
+    "overfitting_flag": true,
+    "best_params": {
+      "subsample": 0.85,
+      "n_estimators": 300,
+      "min_child_weight": 1,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "colsample_bytree": 0.7
+    },
+    "tuning_time_seconds": 208.01
+  }
+}
